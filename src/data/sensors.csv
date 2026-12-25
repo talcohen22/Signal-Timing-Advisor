@@ -1,0 +1,22 @@
+intersection,direction,vehicles_per_hour,green_sec,cycle_sec
+Main & 1st,N,720,40,90
+Main & 1st,S,650,40,90
+Main & 1st,E,310,40,90
+main & 1st,W,280,40,90
+Oak & 5th,N,410,25,60
+Oak & 5th,S,380,25,60
+Oak & 5th,E,790,25,60
+Oak & 5th,E,790,25,60
+Oak & 5th,W,640,25,60
+Harbor & Pine,N,980,70,120
+Harbor & Pine,S,910,70,120
+Harbor & Pine,E,590,40,120
+Harbor & Pine,W,540,40,120
+Station & Mill,N,210,40,90
+Station & Mill,S,,40,90
+Station & Mill,E,240,40,90
+Station & Mill,W,260,40,90
+River & Elm,N,430,50,90
+River & Elm,S,460,50,90
+River & Elm,E,585,30,90
+River & Elm,W,4900,30,90
